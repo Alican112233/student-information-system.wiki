@@ -27,3 +27,12 @@ using PostgreSQL and Docker containers.
 ## Repository
 
 https://github.com/Alican112233/student-information-system
+
+## Weekly Progress Notes
+
+- [Week 1 Progress](Week‐1‐Progress)
+- [Week 2 Progress](Week‐2‐Progress)
+
+## Links
+
+- Docker Hub image: https://hub.docker.com/r/alican112233/sis-project-app
