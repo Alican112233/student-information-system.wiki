@@ -32,6 +32,13 @@ https://github.com/Alican112233/student-information-system
 
 - [Week 1 Progress](Week‐1‐Progress)
 - [Week 2 Progress](Week‐2‐Progress)
+- [Week 3 Progress](Week-3-Progress)
+
+## Project Notes
+
+- [Architecture](Architecture)
+- [Database and Transactions](Database-and-Transactions)
+- [Testing](Testing)
 
 ## Links
 
