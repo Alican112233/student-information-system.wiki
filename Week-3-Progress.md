@@ -10,6 +10,7 @@
 ## Done (16.12)
 - `reset.sh` removes containers, network and volume, and asks before deleting data — PR #31
 - Final README, INSTALL and MANUAL, now in the project root — PR #32
+- Release v1.0: merged develop into main (PR #34), GitHub release, Docker Hub image `v1.0`
 
 ## Tests I ran (16.12)
 - `reset.sh --yes` twice on a separate test setup → second run skips everything without error
@@ -19,4 +20,4 @@
 - CI failed on PR #32 while installing packages, because `packages.microsoft.com` returned 403 → read the log, ran the failed job again, it passed
 
 ## Next
-- Release v1.0, presentation
+- Presentation
